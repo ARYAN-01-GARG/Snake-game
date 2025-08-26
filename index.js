@@ -161,10 +161,10 @@ class Game {
         this.input = new Input();
         this.hud = new HUD();
         this.state = 'menu'; // 'menu' | 'running' | 'paused' | 'over'
-    this.baseSpeed = 5; // slower base speed (cells per second)
-    this.maxSpeed = 10; // lower top speed
-    this.speedStep = 0.10; // gentler acceleration
-    this.speed = this.baseSpeed; // current speed
+        this.baseSpeed = 5.5; // slower base speed (cells per second)
+        this.maxSpeed = 10; // lower top speed
+        this.speedStep = 0.10; // gentler acceleration
+        this.speed = this.baseSpeed; // current speed
         this.accumulator = 0;
         this.lastTime = 0;
         this.score = 0;
